@@ -1,0 +1,83 @@
+:root{
+  --bg:#0b1020;
+  --card:#0f1724;
+  --muted:#94a3b8;
+  --accent:#7c3aed;
+  --glass: rgba(255,255,255,0.03);
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background: radial-gradient(1200px 600px at 10% 10%, rgba(124,58,237,0.08), transparent),
+              linear-gradient(180deg,var(--bg), #07101a);
+  color:#e6eef8;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.5;
+  padding:30px 20px;
+}
+
+/* layout */
+.container{max-width:1100px;margin:0 auto}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:8px 0}
+.logo{font-weight:700}
+nav a{color:var(--muted);margin-left:18px;text-decoration:none;font-size:15px}
+nav a:hover{color:#fff;text-decoration:underline}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1fr 360px;gap:30px;align-items:center;padding:30px 0}
+@media(max-width:820px){ .hero{grid-template-columns:1fr; padding-bottom:10px} .hero-right{order:-1;margin-bottom:20px} }
+
+.hero-left h1{font-size:34px;margin:0 0 10px}
+.hero-left .accent{color:var(--accent)}
+.lead{color:var(--muted);margin-bottom:16px}
+.buttons{display:flex;gap:12px;margin-bottom:18px}
+.btn{display:inline-block;padding:10px 16px;border-radius:12px;text-decoration:none;cursor:pointer;border:1px solid transparent;font-weight:600}
+.btn.primary{background:linear-gradient(90deg,var(--accent),#4f46e5);box-shadow:0 6px 18px rgba(79,70,229,0.18)}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+
+/* stats */
+.stats{display:flex;gap:18px;margin-top:6px}
+.stats div{background:var(--glass);padding:10px 12px;border-radius:10px;text-align:center}
+.stats strong{display:block;font-size:18px}
+
+/* photo card */
+.photo-card{width:320px;height:320px;border-radius:18px;overflow:hidden;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));display:flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,0.04)}
+.photo-card img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1);transition:transform .5s ease;border-radius:18px}
+.photo-card:hover img{transform:scale(1.03)}
+
+.upload{display:inline-flex;margin-top:12px;align-items:center;gap:8px;cursor:pointer;background:rgba(255,255,255,0.03);padding:8px 10px;border-radius:10px;border:1px solid rgba(255,255,255,0.03)}
+.upload input{display:none}
+.hint{color:var(--muted);font-size:12px;margin-top:6px}
+
+/* cards */
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:14px;margin-top:18px;border:1px solid rgba(255,255,255,0.03)}
+.card h2{margin:0 0 8px}
+
+/* projects grid */
+.grid .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+@media(max-width:900px){.grid .projects{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.grid .projects{grid-template-columns:1fr}}
+.project{padding:12px;border-radius:10px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.02)}
+.small-link{display:inline-block;margin-top:8px;color:var(--muted);text-decoration:none;font-size:14px}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.contact-grid textarea{grid-column:span 2}
+@media(max-width:700px){.contact-grid{grid-template-columns:1fr} .contact-grid textarea{grid-column:span 1}}
+.contact-grid input,.contact-grid textarea{background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.03);padding:10px;border-radius:8px;color:#eaf4ff}
+
+/* form actions */
+.form-actions{display:flex;align-items:center;gap:12px;margin-top:6px}
+.status{color:var(--muted);font-size:14px}
+
+/* footer */
+.footer{text-align:center;color:var(--muted);margin:22px 0 40px;font-size:14px}
+
+/* animations */
+.fade-up{opacity:0;transform:translateY(14px);transition:all .7s cubic-bezier(.2,.9,.3,1)}
+.visible{opacity:1;transform:translateY(0)}
+/* smooth link scroll */
+html{scroll-behavior:smooth}

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ur">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Muzamil — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="nav">
+      <div class="logo">Muzamil bhangwar</div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section id="home" class="hero">
+        <div class="hero-left">
+          <h1>Assalam-o-Alaikum — <span class="accent">Muzamil</span></h1>
+          <p class="lead">Main web developer seekh raha hoon — clean aur responsive websites banata hoon.</p>
+          <div class="buttons">
+            <a href="#contact" class="btn primary">Hire me</a>
+            <a href="#projects" class="btn ghost">See Projects</a>
+          </div>
+
+          <div class="stats">
+            <div><strong>15+</strong><span>Projects</span></div>
+            <div><strong>1+</strong><span>Years Freelancing</span></div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="photo-card">
+            <img id="profileImg" src="https://via.placeholder.com/400x400?text=Upload+Photo" alt="profile" />
+          </div>
+
+          <label class="upload">
+            <input id="fileInput" type="file" accept="image/*" />
+            <span>Upload Photo</span>
+          </label>
+          <div class="hint">Tip: Square photo best hai</div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="card fade-up">
+        <h2>About Me</h2>
+        <p>Main class 11 ka student hoon aur web development seekh raha hoon. HTML, CSS, JavaScript aur basic React par kaam karta hoon. Mera maqsad clean UI aur efficient code banana hai.</p>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" class="card grid fade-up">
+        <h2>Projects</h2>
+        <div class="projects">
+          <article class="project">
+            <h3>Personal Website</h3>
+            <p>Responsive portfolio site — HTML/CSS/JS.</p>
+            <a class="small-link" href="#">View</a>
+          </article>
+          <article class="project">
+            <h3>E-commerce UI</h3>
+            <p>Clean frontend for small shop.</p>
+            <a class="small-link" href="#">View</a>
+          </article>
+          <article class="project">
+            <h3>Todo App</h3>
+            <p>Fullstack todo app with auth (demo).</p>
+            <a class="small-link" href="#">View</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="card fade-up">
+        <h2>Contact</h2>
+        <form id="contactForm" class="contact-grid">
+          <input name="name" id="name" placeholder="Your name" required />
+          <input name="email" id="email" placeholder="Email" required />
+          <textarea name="message" id="message" placeholder="Message" rows="5" required></textarea>
+
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Send Message</button>
+            <div id="status" class="status"></div>
+          </div>
+        </form>
+        <p class="small">Note: Ye form abhi local hai — backend configured nahi. Main backend add kar du to messages server par aa jayenge.</p>
+      </section>
+
+      <footer class="footer">Made with ❤️ — Customize as you like</footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
